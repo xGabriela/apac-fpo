@@ -4,8 +4,6 @@ Site que conta os procedimentos de um arquivo de exportação APAC, soma as quan
 
 **Acesse:** https://xgabriela.github.io/apac-fpo/
 
-> **Não envie arquivos APAC ou FPO para este repositório.** Ele é público, e a APAC contém dados pessoais de pacientes.
-
 ## O que o site faz
 
 - Lê a APAC e mostra competência, origem, destino e as quantidades por CNES e procedimento.
@@ -91,22 +89,10 @@ Cada linha tem 97 números. Os tamanhos seguem a coluna "TAM" do layout oficial.
 | Valor do incremento | 15 | 68 a 82 |
 | Total com incremento | 15 | 83 a 97 |
 
-## Tabela SIGTAP
-
-Nomes, valores e financiamentos vêm da SIGTAP de **10/2025**, copiada do repositório [rdsilva/SIGTAP](https://github.com/rdsilva/SIGTAP). Procedimentos criados depois aparecem sem nome e sem valor.
-
-Para atualizar, substitua o conteúdo do bloco `<script type="text/plain" id="sigtap">` do `index.html`. Cada linha segue este formato, com o valor ambulatorial em centavos:
-
-```
-código com dígito|financiamento|valor|nome
-0301010072|06|1000|CONSULTA MEDICA EM ATENÇÃO ESPECIALIZADA
-```
 
 ## Tecnologia e publicação
 
 O site inteiro está no `index.html`, em HTML, CSS e JavaScript, sem dependências nem instalação. Para usar no computador, basta abrir o arquivo no navegador.
-
-Para publicar no GitHub Pages, vá em **Settings > Pages** e escolha a branch `main` e a pasta `/ (root)`.
 
 ## Aviso
 
